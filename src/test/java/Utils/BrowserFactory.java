@@ -30,6 +30,9 @@ public class BrowserFactory {
         driver.get(url);
         return driver;
     }
-
+    //@test
+    //public void test(){
+       // startBrowser("chrome","https://www.ndosiautomation.co.za/");
+//}
 
 }
